@@ -22,9 +22,6 @@
 </p>
 
 ###
-
-<div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Holden9607&layout=compact&theme=algolia&hide_border=false" width="495" alt="languages graph" />
   <img src="https://streak-stats.demolab.com?user=Holden9607&locale=en&mode=daily&theme=algolia&hide_border=false&border_radius=5&order=3" width="495" alt="streak graph" />
 </div>
 
