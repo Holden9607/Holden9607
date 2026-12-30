@@ -22,9 +22,10 @@
 </p>
 
 ###
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=Holden9607&locale=en&mode=daily&theme=algolia&hide_border=false&border_radius=5&order=3" width="495" alt="streak graph" />
 </div>
-
+</p>
 ###
 
 <div align="center">
