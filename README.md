@@ -18,7 +18,6 @@
   <img src="https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white&style=for-the-badge" height="56" alt="dot-net logo" />
   <img src="https://img.shields.io/badge/GNU%20Bash-4EAA25?logo=gnubash&logoColor=white&style=for-the-badge" height="56" alt="bash logo" />
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white&style=for-the-badge" height="56" alt="bootstrap logo" />
-  <img src="https://skillicons.dev/icons?i=java" height="56" alt="java logo" />
 </p>
 
 ###
