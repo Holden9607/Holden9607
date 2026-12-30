@@ -28,12 +28,6 @@
 ###
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Holden9607&theme=algolia&margin-w=15" width="100%" alt="trophy graph" />
-</div>
-
-###
-
-<div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Holden9607&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" width="100%" alt="activity-graph graph" />
 </div>
 
